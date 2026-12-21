@@ -1,0 +1,9 @@
+Grid              : 64 x 64 cells, 16 member(s), 672 steps each
+Time step         : 257.14 s (must be at most 260.83 s)
+Final grid sum    : 114748.58097247731 (member 0)
+Cell updates      : 44040192
+Read input        : 0.1057 s
+Stencil           : 0.3155 s
+Statistics        : 0.0519 s
+Write results     : 0.1323 s
+Total             : 0.6161 s

@@ -1,0 +1,8 @@
+PASS  1. Same value everywhere: wind changes nothing error 0
+PASS  2. Decay only: C0 * (1 - lambda*dt)^n        80 -> 69.2453, error 8.5e-14
+PASS  3. Emission 5 per hour for 2 hours: +10      80 -> 90, error 1.1e-13
+PASS  4. Diffusion: smog spreads, total is the same total 1000.000000, middle cell 1000 -> 40.4
+PASS  5. Wind to the east: smog moves east only    east neighbour 282.1, west neighbour 0.0
+PASS  6. Wind to the north: smog moves north only  north neighbour 282.1, south neighbour 0.0
+PASS  7. East inflow only when wind comes from east east edge 10 -> 98.6 (u=-1), no change (u=+1)
+ALL TESTS PASSED

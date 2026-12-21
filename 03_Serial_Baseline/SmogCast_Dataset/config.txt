@@ -1,0 +1,13 @@
+rows=64
+cols=64
+hours=48
+members=32
+main_run_members=16
+cell_size_m=1875
+steps_per_hour=14
+diffusion_K_m2_s=50
+decay_lambda_per_s=0.00002
+threshold_1_ug_m3=150
+threshold_2_ug_m3=250
+east_inflow_ug_m3=100
+hour0_clock_hour=0
