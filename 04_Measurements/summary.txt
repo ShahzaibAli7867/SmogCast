@@ -1,0 +1,18 @@
+64x64, 16 member(s), 10 runs
+  Read input     average   0.1090 s   minimum   0.0757 s   maximum   0.1638 s    15.2 %
+  Stencil        average   0.3728 s   minimum   0.2716 s   maximum   0.6044 s    52.1 %
+  Statistics     average   0.0580 s   minimum   0.0436 s   maximum   0.0933 s     8.1 %
+  Write results  average   0.1652 s   minimum   0.1170 s   maximum   0.2425 s    23.1 %
+  Total          average   0.7152 s   minimum   0.5177 s   maximum   1.1175 s   100.0 %
+S, 1 member(s), 10 runs
+  Read input     average   0.2791 s   minimum   0.2423 s   maximum   0.3822 s    52.7 %
+  Stencil        average   0.1449 s   minimum   0.1062 s   maximum   0.3050 s    27.4 %
+  Statistics     average   0.0102 s   minimum   0.0071 s   maximum   0.0203 s     1.9 %
+  Write results  average   0.0913 s   minimum   0.0739 s   maximum   0.1260 s    17.2 %
+  Total          average   0.5294 s   minimum   0.4411 s   maximum   0.7305 s   100.0 %
+M, 1 member(s), 5 runs
+  Read input     average   5.4251 s   minimum   4.0362 s   maximum   7.2351 s    31.1 %
+  Stencil        average  11.0401 s   minimum   9.1726 s   maximum  13.1532 s    63.3 %
+  Statistics     average   0.1435 s   minimum   0.1198 s   maximum   0.1724 s     0.8 %
+  Write results  average   0.7885 s   minimum   0.5890 s   maximum   1.1683 s     4.5 %
+  Total          average  17.4420 s   minimum  14.5511 s   maximum  21.1622 s   100.0 %

@@ -1,0 +1,11 @@
+PASS  final grid (member 0)    largest difference = 1.42e-14
+PASS  district means           largest difference = 5e-11
+PASS  district maxima          largest difference = 4.98e-10
+PASS  population exposure      largest difference = 5e-11
+PASS  cells above limit 1      largest difference = 0
+PASS  cells above limit 2      largest difference = 0
+PASS  top-20 values            largest difference = 5e-10
+PASS  1 km probability map     largest difference = 0
+16 member(s), PM2.5 range at hour ends: 22.8 (lowest district mean) to 133.9
+Highest share of members above limit 1: 0.00, limit 2: 0.00
+ALL CHECKS PASSED

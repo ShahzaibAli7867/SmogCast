@@ -1,0 +1,4 @@
+1 thread(s): 16.4 GB/s
+2 thread(s): 25.6 GB/s
+4 thread(s): 25.6 GB/s
+8 thread(s): 22.9 GB/s
