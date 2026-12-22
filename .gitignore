@@ -3,3 +3,4 @@ serial
 memory_test
 *.exe
 __pycache__/
+.claude/settings.local.json

@@ -2,6 +2,7 @@
 // Forecasts PM2.5 on a grid for 48 hours with a five-point stencil.
 //
 // Build: g++ -O2 serial.cpp -o serial
+//        (macOS / Apple clang: g++ -std=c++17 -O2 serial.cpp -o serial)
 // Run:   ./serial                                  (16 members)
 //        ./serial 1                                (1 member)
 //        ./serial 16 SmogCast_Dataset sample_output
@@ -57,10 +58,19 @@ vector<double> readCsv(const string& path) {
         const char* end = p + line.size();
         while (p < end) {
             double x;
+#if defined(__cpp_lib_to_chars)
             auto result = from_chars(p, end, x);          // text -> number
             if (result.ec != errc()) fail("bad number in " + path);
+            const char* next = result.ptr;
+#else
+            // macOS libc++ has no from_chars for double, so use strtod there
+            char* next_c;
+            x = strtod(p, &next_c);
+            if (next_c == p) fail("bad number in " + path);
+            const char* next = next_c;
+#endif
             numbers.push_back(x);
-            p = result.ptr + 1;                           // jump over the comma
+            p = next + 1;                                 // jump over the comma
         }
     }
     return numbers;
